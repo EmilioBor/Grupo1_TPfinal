@@ -1,0 +1,494 @@
+fecha,sucursal,producto,categoria,cantidad,precio_unitario,facturacion
+2026-05-21,La Plata Centro,Agua 2L,Bebidas,4,1231.05,4924.2
+2026-10-30,La Plata Centro,Alimento perro 3kg,Mascotas,7,6404.65,44832.549999999996
+2026-09-16,La Plata Norte,Jabon tocador,Higiene personal,10,976.76,9767.6
+2026-04-23,La Plata Centro,Alimento gato 1kg,Mascotas,8,4332.8,34662.4
+2026-06-24,Berisso,Limpiador multiuso,Limpieza,5,2316.61,11583.050000000001
+2026-07-14,Berisso,Agua 2L,Bebidas,2,1284.0,2568.0
+2026-08-24,Ensenada,Queso cremoso 1kg,Lacteos,9,7798.31,70184.79000000001
+2026-11-18,Berisso,Jugo 1L,Bebidas,10,2176.71,21767.1
+2026-01-24,Berisso,Shampoo 400ml,Higiene personal,11,3698.64,40685.04
+2026-02-21,Berisso,Gaseosa 2.25L,Bebidas,7,2697.5,18882.5
+2026-07-01,La Plata Centro,Jabon en polvo 800g,Limpieza,4,3675.58,14702.32
+2026-03-25,City Bell,Lavandina 1L,Limpieza,8,1490.75,11926.0
+2026-01-29,Berisso,Pasta dental,Higiene personal,4,2027.77,8111.08
+2026-02-03,City Bell,Mermelada 454g,Almacen,4,2769.46,11077.84
+2026-09-13,Ensenada,Galletitas dulces,Panaderia,7,1947.19,13630.33
+2026-03-13,City Bell,Jabon en polvo 800g,Limpieza,4,3751.89,15007.56
+2026-10-26,La Plata Norte,Crema 200ml,Lacteos,7,2076.06,14532.42
+2026-08-05,Ensenada,Lavandina 1L,Limpieza,10,1348.59,13485.9
+2026-10-11,La Plata Centro,Verduras congeladas,Congelados,14,3023.1,42323.4
+2026-11-25,Ensenada,Alimento gato 1kg,Mascotas,6,3745.21,22471.260000000002
+2026-01-02,Berisso,Limpiador multiuso,Limpieza,12,2856.89,34282.68
+2026-09-17,Berisso,Alimento perro 3kg,Mascotas,15,6565.85,98487.75
+2026-04-12,La Plata Norte,Arena sanitaria,Mascotas,3,3472.61,10417.83
+2026-01-01,La Plata Centro,Arena sanitaria,Mascotas,10,3420.36,34203.6
+2026-06-07,City Bell,Jugo 1L,Bebidas,4,1705.02,6820.08
+2026-09-06,City Bell,Agua 2L,Bebidas,14,1170.99,16393.86
+2026-09-01,City Bell,Lavandina 1L,Limpieza,9,1394.31,12548.789999999999
+2026-10-04,La Plata Norte,Cafe 250g,Almacen,13,5714.69,74290.97
+2026-11-29,City Bell,Crema 200ml,Lacteos,6,2124.0,12744.0
+2026-05-07,La Plata Centro,Hamburguesas x4,Congelados,4,4316.2,17264.8
+2026-10-29,La Plata Centro,Alimento perro 3kg,Mascotas,4,6351.53,25406.12
+2026-01-17,City Bell,Shampoo 400ml,Higiene personal,14,3818.6,53460.4
+2026-09-06,City Bell,Pasta dental,Higiene personal,4,1875.19,7500.76
+2026-08-31,La Plata Centro,Papas congeladas 1kg,Congelados,13,3908.26,50807.380000000005
+2026-07-01,La Plata Centro,Cerveza sin alcohol  lata,Bebidas,7,2106.99,14748.929999999998
+2026-07-26,La Plata Centro,Agua 2L,Bebidas,12,1276.33,15315.96
+2026-04-08,Ensenada,Jabon tocador,Higiene personal,9,1116.04,10044.36
+2026-08-25,La Plata Centro,Jabon en polvo 800g,Limpieza,4,3883.98,15535.92
+2026-01-26,La Plata Centro,Hamburguesas x4,Congelados,11,5662.97,62292.670000000006
+2026-03-27,La Plata Norte,Gaseosa 2.25L,Bebidas,7,2871.94,20103.58
+2026-03-26,Ensenada,Azucar 1kg,Almacen,7,1320.97,9246.79
+2026-05-27,City Bell,Crema 200ml,Lacteos,7,2286.85,16007.949999999999
+2026-04-08,La Plata Centro,Papas congeladas 1kg,Congelados,5,3686.71,18433.55
+2026-06-10,Ensenada,Alimento perro 3kg,Mascotas,1,6444.31,6444.31
+2026-03-22,La Plata Centro,Arena sanitaria,Mascotas,1,4088.82,4088.82
+2026-11-01,La Plata Norte,Detergente 750ml,Limpieza,2,2381.64,4763.28
+2026-10-19,La Plata Centro,Azucar 1kg,Almacen,4,1580.51,6322.04
+2026-10-26,Berisso,Cerveza sin alcohol  lata,Bebidas,10,2177.35,21773.5
+2026-05-03,Berisso,Pasta dental,Higiene personal,5,1797.72,8988.6
+2026-02-07,City Bell,Verduras congeladas,Congelados,1,2645.46,2645.46
+2026-10-03,La Plata Norte,Agua 2L,Bebidas,4,1341.3,5365.2
+2026-05-06,Ensenada,Pan lactal,Panaderia,6,2703.39,16220.34
+2026-06-04,City Bell,Arena sanitaria,Mascotas,10,4113.05,41130.5
+2026-06-03,La Plata Norte,Yerba 1kg,Alimentos,15,4531.87,67978.05
+2026-02-24,Berisso,Queso cremoso 1kg,Lacteos,12,8890.72,106688.63999999998
+2026-06-25,Berisso,Yogur 190g,Lacteos,4,1031.94,4127.76
+2026-05-09,La Plata Centro,Alimento gato 1kg,Mascotas,15,4725.04,70875.6
+2026-05-22,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,1,1850.23,1850.23
+2026-08-15,City Bell,Yogur 190g,Lacteos,9,1037.12,9334.079999999998
+2026-02-08,La Plata Norte,Arroz 1kg,Alimentos,15,1957.15,29357.25
+2026-07-09,Ensenada,Alimento perro 3kg,Mascotas,10,7529.45,75294.5
+2026-06-07,La Plata Centro,Detergente 750ml,Limpieza,6,2529.33,15175.98
+2026-05-02,La Plata Norte,Cafe 250g,Almacen,14,4829.5,67613.0
+2026-04-02,Ensenada,Azucar 1kg,Almacen,12,1736.02,20832.239999999998
+2026-03-23,Ensenada,Pasta dental,Higiene personal,13,1962.69,25514.97
+2026-04-24,Ensenada,Leche 1L,Alimentos,4,1799.96,7199.84
+2026-04-27,La Plata Norte,Harina 1kg,Panaderia,4,1064.52,4258.08
+2026-05-23,Berisso,Mermelada 454g,Almacen,14,2161.98,30267.72
+2026-10-02,La Plata Centro,Pan rallado,Panaderia,6,1626.48,9758.880000000001
+2026-10-25,City Bell,Yogur 190g,Lacteos,5,846.9,4234.5
+2026-06-10,City Bell,Mermelada 454g,Almacen,7,2548.47,17839.289999999997
+2026-10-23,Ensenada,Cerveza sin alcohol  lata,Bebidas,4,2008.48,8033.92
+2026-10-03,La Plata Norte,Yerba 1kg,Alimentos,11,4602.48,50627.28
+2026-02-05,City Bell,Pan rallado,Panaderia,11,1618.72,17805.920000000002
+2026-06-03,Ensenada,Pan lactal,Panaderia,9,2723.8,24514.2
+2026-06-01,Ensenada,Pan rallado,Panaderia,9,1285.46,11569.14
+2026-11-12,City Bell,Cafe 250g,Almacen,10,5045.48,50454.799999999996
+2026-05-27,City Bell,Fideos 500g,Alimentos,4,1412.55,5650.2
+2026-08-15,City Bell,Pan rallado,Panaderia,8,1515.76,12126.08
+2026-02-13,City Bell,Papas congeladas 1kg,Congelados,5,4035.08,20175.4
+2026-05-01,La Plata Norte,Pan lactal,Panaderia,11,2724.75,29972.25
+2026-01-24,City Bell,Detergente 750ml,Limpieza,4,2585.4,10341.6
+2026-08-01,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,15,2244.75,33671.25
+2026-07-24,La Plata Centro,Conserva de tomate,Almacen,4,1201.55,4806.2
+2026-04-23,City Bell,Cerveza sin alcohol  lata,Bebidas,3,2354.59,7063.77
+2026-10-13,La Plata Centro,Hamburguesas x4,Congelados,4,5545.16,22180.64
+2026-08-26,City Bell,Papas congeladas 1kg,Congelados,11,4053.42,44587.62
+2026-11-10,City Bell,Pan rallado,Panaderia,14,1534.1,21477.399999999998
+2026-03-23,Ensenada,Conserva de tomate,Almacen,12,1479.98,17759.760000000002
+2026-11-23,City Bell,Yogur 190g,Lacteos,5,1054.26,5271.3
+2026-05-21,Berisso,Papas congeladas 1kg,Congelados,8,3522.66,28181.28
+2026-06-21,La Plata Centro,Pasta dental,Higiene personal,6,2066.23,12397.380000000001
+2026-04-29,La Plata Norte,Lavandina 1L,Limpieza,7,1632.28,11425.96
+2026-07-28,Ensenada,Cerveza sin alcohol  lata,Bebidas,6,2189.85,13139.099999999999
+2026-08-04,City Bell,Aceite 900ml,Alimentos,7,3684.64,25792.48
+2026-07-14,Berisso,Yerba 1kg,Alimentos,8,3703.43,29627.44
+2026-08-03,City Bell,Crema 200ml,Lacteos,9,2318.93,20870.37
+2026-04-23,La Plata Centro,Desodorante,Higiene personal,5,2729.03,13645.150000000001
+2026-07-27,Ensenada,Mermelada 454g,Almacen,12,2230.83,26769.96
+2026-07-21,La Plata Centro,Detergente 750ml,Limpieza,10,2308.5,23085.0
+2026-03-11,La Plata Centro,Cerveza sin alcohol  lata,Bebidas,14,2138.87,29944.18
+2026-06-17,Berisso,Crema 200ml,Lacteos,4,2134.46,8537.84
+2026-01-27,La Plata Centro,Yerba 1kg,Alimentos,6,3978.52,23871.12
+2026-05-07,City Bell,Arroz 1kg,Alimentos,4,2037.18,8148.72
+2026-03-06,City Bell,Lavandina 1L,Limpieza,8,1621.26,12970.08
+2026-05-12,City Bell,Desodorante,Higiene personal,13,2674.81,34772.53
+2026-06-09,Berisso,Gaseosa 2.25L,Bebidas,2,2950.1,5900.2
+2026-04-12,La Plata Norte,Conserva de tomate,Almacen,2,1374.92,2749.84
+2026-11-04,City Bell,Jugo 1L,Bebidas,13,1741.0,22633.0
+2026-09-30,La Plata Centro,Fideos 500g,Alimentos,7,1509.84,10568.88
+2026-06-24,Ensenada,Arena sanitaria,Mascotas,1,3972.05,3972.05
+2026-07-05,Ensenada,Cerveza sin alcohol  lata,Bebidas,11,2409.69,26506.59
+2026-04-01,Berisso,Limpiador multiuso,Limpieza,12,2591.31,31095.72
+2026-08-27,City Bell,Alimento gato 1kg,Mascotas,7,4623.65,32365.549999999996
+2026-05-06,Berisso,Manteca 200g,Lacteos,14,3017.01,42238.14
+2026-08-26,Ensenada,Papas congeladas 1kg,Congelados,10,4146.09,41460.9
+2026-09-11,Ensenada,Pan lactal,Panaderia,14,2737.01,38318.14
+2026-05-13,City Bell,Pasta dental,Higiene personal,6,1735.02,10410.119999999999
+2026-09-22,Ensenada,Queso cremoso 1kg,Lacteos,4,7698.31,30793.24
+2026-09-01,Ensenada,Papas congeladas 1kg,Congelados,11,4264.86,46913.46
+2026-05-31,La Plata Norte,Arroz 1kg,Alimentos,4,1802.38,7209.52
+2026-08-31,Ensenada,Manteca 200g,Lacteos,9,2702.12,24319.079999999998
+2026-06-30,Berisso,Alimento gato 1kg,Mascotas,12,4166.11,49993.31999999999
+2026-03-03,La Plata Centro,Yogur 190g,Lacteos,12,890.89,10690.68
+2026-04-05,Ensenada,Arena sanitaria,Mascotas,4,3307.2,13228.8
+2026-02-21,La Plata Norte,Manteca 200g,Lacteos,14,2439.41,34151.74
+2026-06-04,La Plata Norte,Galletitas dulces,Panaderia,1,1857.09,1857.09
+2026-01-28,La Plata Norte,Queso cremoso 1kg,Lacteos,9,8224.95,74024.55
+2026-01-07,Ensenada,Hamburguesas x4,Congelados,10,4633.45,46334.5
+2026-04-05,Ensenada,Verduras congeladas,Congelados,1,2484.93,2484.93
+2026-07-25,La Plata Centro,Agua 2L,Bebidas,8,1172.89,9383.12
+2026-10-16,La Plata Norte,Lavandina 1L,Limpieza,5,1358.33,6791.65
+2026-11-07,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,10,2346.17,23461.7
+2026-08-19,City Bell,Alimento gato 1kg,Mascotas,15,4152.55,62288.25
+2026-10-19,La Plata Centro,Mermelada 454g,Almacen,10,2155.37,21553.699999999997
+2026-05-16,La Plata Norte,Jabon tocador,Higiene personal,11,994.79,10942.689999999999
+2026-03-22,City Bell,Detergente 750ml,Limpieza,1,2205.62,2205.62
+2026-01-17,Berisso,Verduras congeladas,Congelados,4,2512.72,10050.88
+2026-04-30,City Bell,Hamburguesas x4,Congelados,15,4604.96,69074.4
+2026-02-28,La Plata Norte,Desodorante,Higiene personal,9,2558.1,23022.899999999998
+2026-02-06,Berisso,Yogur 190g,Lacteos,1,883.29,883.29
+2026-03-05,Ensenada,Crema 200ml,Lacteos,8,2281.87,18254.96
+2026-08-13,Ensenada,Crema 200ml,Lacteos,2,2224.76,4449.52
+2026-01-14,City Bell,Harina 1kg,Panaderia,2,1138.41,2276.82
+2026-10-23,La Plata Norte,Fideos 500g,Alimentos,1,1552.51,1552.51
+2026-05-23,Ensenada,Pizza congelada,Congelados,3,6602.87,19808.61
+2026-08-29,Berisso,Hamburguesas x4,Congelados,6,4812.02,28872.120000000003
+2026-06-18,Berisso,Gaseosa 2.25L,Bebidas,7,3046.69,21326.83
+2026-09-21,City Bell,Cerveza sin alcohol  lata,Bebidas,14,2470.52,34587.28
+2026-01-28,City Bell,Pizza congelada,Congelados,4,5798.98,23195.92
+2026-01-27,La Plata Norte,Pizza congelada,Congelados,4,5376.65,21506.6
+2026-09-06,City Bell,Crema 200ml,Lacteos,2,1866.19,3732.38
+2026-06-09,Ensenada,Jabon tocador,Higiene personal,9,972.51,8752.59
+2026-02-28,La Plata Norte,Gaseosa 2.25L,Bebidas,8,3259.53,26076.24
+2026-09-18,Ensenada,Verduras congeladas,Congelados,12,2501.27,30015.239999999998
+2026-08-22,La Plata Norte,Papas congeladas 1kg,Congelados,9,3601.23,32411.07
+2026-03-11,Ensenada,Arena sanitaria,Mascotas,14,3153.3,44146.200000000004
+2026-01-02,City Bell,Harina 1kg,Panaderia,5,1317.38,6586.900000000001
+2026-08-17,Berisso,Papas congeladas 1kg,Congelados,9,3998.68,35988.119999999995
+2026-07-13,La Plata Norte,Arena sanitaria,Mascotas,8,4059.49,32475.92
+2026-04-30,La Plata Centro,Desodorante,Higiene personal,14,3004.19,42058.66
+2026-07-15,La Plata Norte,Pan rallado,Panaderia,7,1647.13,11529.91
+2026-03-06,Berisso,Hamburguesas x4,Congelados,9,5614.11,50526.99
+2026-02-21,La Plata Centro,Cerveza sin alcohol  lata,Bebidas,9,2421.58,21794.22
+2026-03-21,Berisso,Limpiador multiuso,Limpieza,2,2552.12,5104.24
+2026-11-29,City Bell,Pan rallado,Panaderia,2,1589.74,3179.48
+2026-11-17,Ensenada,Mermelada 454g,Almacen,12,2750.96,33011.520000000004
+2026-11-13,Berisso,Alimento perro 3kg,Mascotas,2,6843.1,13686.2
+2026-08-11,La Plata Centro,Shampoo 400ml,Higiene personal,2,4321.63,8643.26
+2026-06-03,Berisso,Papas congeladas 1kg,Congelados,15,3465.87,51988.049999999996
+2026-07-03,La Plata Norte,Fideos 500g,Alimentos,6,1412.89,8477.34
+2026-10-17,La Plata Norte,Alimento gato 1kg,Mascotas,11,4582.8,50410.8
+2026-11-09,La Plata Norte,Detergente 750ml,Limpieza,14,2188.48,30638.72
+2026-04-29,Ensenada,Papas congeladas 1kg,Congelados,8,4178.35,33426.8
+2026-08-27,City Bell,Queso cremoso 1kg,Lacteos,15,8213.46,123201.9
+2026-08-15,Berisso,Detergente 750ml,Limpieza,6,2587.85,15527.099999999999
+2026-08-22,Ensenada,Mermelada 454g,Almacen,14,2329.53,32613.420000000002
+2026-05-02,City Bell,Hamburguesas x4,Congelados,7,5047.57,35332.99
+2026-01-12,Berisso,Manteca 200g,Lacteos,14,2801.42,39219.880000000005
+2026-01-26,Ensenada,Yerba 1kg,Alimentos,15,4460.07,66901.04999999999
+2026-11-07,La Plata Norte,Yogur 190g,Lacteos,13,936.41,12173.33
+2026-11-18,La Plata Centro,Yogur 190g,Lacteos,2,1093.47,2186.94
+2026-01-18,La Plata Norte,Crema 200ml,Lacteos,10,2077.86,20778.600000000002
+2026-06-17,La Plata Norte,Jugo 1L,Bebidas,12,1908.84,22906.079999999998
+2026-09-29,La Plata Norte,Jabon en polvo 800g,Limpieza,9,3923.76,35313.840000000004
+2026-06-01,La Plata Centro,Crema 200ml,Lacteos,12,2396.35,28756.199999999997
+2026-03-14,Ensenada,Hamburguesas x4,Congelados,13,5615.76,73004.88
+2026-02-16,Berisso,Alimento gato 1kg,Mascotas,13,4093.33,53213.29
+2026-08-21,Berisso,Alimento perro 3kg,Mascotas,6,7789.31,46735.86
+2026-02-25,La Plata Centro,Mermelada 454g,Almacen,11,2280.35,25083.85
+2026-11-09,Ensenada,Alimento gato 1kg,Mascotas,4,4404.61,17618.44
+2026-03-01,La Plata Centro,Crema 200ml,Lacteos,3,1876.57,5629.71
+2026-03-01,City Bell,Crema 200ml,Lacteos,2,1995.92,3991.84
+2026-08-21,City Bell,Limpiador multiuso,Limpieza,6,2702.86,16217.16
+2026-08-01,Ensenada,Cafe 250g,Almacen,11,4730.47,52035.170000000006
+2026-01-17,Ensenada,Mermelada 454g,Almacen,12,2378.78,28545.36
+2026-07-05,Berisso,Papas congeladas 1kg,Congelados,2,4579.69,9159.38
+2026-07-03,La Plata Norte,Arena sanitaria,Mascotas,1,3498.05,3498.05
+2026-02-16,City Bell,Cerveza sin alcohol  lata,Bebidas,11,1981.63,21797.93
+2026-06-20,City Bell,Arroz 1kg,Alimentos,4,2117.96,8471.84
+2026-10-11,La Plata Norte,Shampoo 400ml,Higiene personal,4,4118.07,16472.28
+2026-11-02,La Plata Norte,Galletitas dulces,Panaderia,1,1637.41,1637.41
+2026-03-31,La Plata Centro,Jabon en polvo 800g,Limpieza,2,3666.28,7332.56
+2026-07-03,City Bell,Detergente 750ml,Limpieza,13,2456.36,31932.68
+2026-02-02,Berisso,Alimento perro 3kg,Mascotas,8,7304.27,58434.16
+2026-02-25,City Bell,Arena sanitaria,Mascotas,8,3609.03,28872.24
+2026-06-04,La Plata Centro,Yerba 1kg,Alimentos,8,4506.61,36052.88
+2026-07-25,Ensenada,Leche 1L,Alimentos,7,1737.33,12161.31
+2026-02-11,La Plata Centro,Hamburguesas x4,Congelados,6,5099.95,30599.699999999997
+2026-11-16,Berisso,Jabon en polvo 800g,Limpieza,11,3589.07,39479.770000000004
+2026-08-21,La Plata Centro,Mermelada 454g,Almacen,9,2547.91,22931.19
+2026-08-09,Ensenada,Gaseosa 2.25L,Bebidas,8,3210.0,25680.0
+2026-07-24,Berisso,Pan rallado,Panaderia,7,1538.44,10769.08
+2026-05-11,Ensenada,Mermelada 454g,Almacen,6,2798.59,16791.54
+2026-02-13,Berisso,Agua 2L,Bebidas,2,1312.43,2624.86
+2026-10-28,La Plata Centro,Detergente 750ml,Limpieza,9,2306.71,20760.39
+2026-08-05,La Plata Centro,Mermelada 454g,Almacen,14,2771.41,38799.74
+2026-06-30,La Plata Norte,Manteca 200g,Lacteos,2,2738.78,5477.56
+2026-04-25,City Bell,Limpiador multiuso,Limpieza,14,2281.16,31936.239999999998
+2026-05-23,Ensenada,Pan lactal,Panaderia,10,2653.97,26539.699999999997
+2026-11-11,La Plata Centro,Arena sanitaria,Mascotas,11,3754.83,41303.13
+2026-04-03,Berisso,Queso cremoso 1kg,Lacteos,5,9271.88,46359.399999999994
+2026-01-04,City Bell,Harina 1kg,Panaderia,3,1369.15,4107.450000000001
+2026-03-14,La Plata Centro,Azucar 1kg,Almacen,12,1604.93,19259.16
+2026-07-12,La Plata Norte,Gaseosa 2.25L,Bebidas,7,2845.06,19915.42
+2026-06-16,City Bell,Harina 1kg,Panaderia,13,1394.91,18133.83
+2026-03-21,La Plata Centro,Agua 2L,Bebidas,3,1438.23,4314.6900000000005
+2026-08-15,City Bell,Jugo 1L,Bebidas,11,1913.69,21050.59
+2026-05-20,La Plata Centro,Pizza congelada,Congelados,4,6196.3,24785.2
+2026-02-26,City Bell,Pan rallado,Panaderia,5,1516.85,7584.25
+2026-01-24,City Bell,Verduras congeladas,Congelados,4,2596.31,10385.24
+2026-04-15,La Plata Norte,Arroz 1kg,Alimentos,5,2094.48,10472.4
+2026-06-17,Ensenada,Manteca 200g,Lacteos,2,2294.03,4588.06
+2026-07-14,City Bell,Lavandina 1L,Limpieza,9,1636.65,14729.85
+2026-07-01,La Plata Centro,Arena sanitaria,Mascotas,2,3496.92,6993.84
+2026-08-24,Berisso,Azucar 1kg,Almacen,15,1355.04,20325.6
+2026-11-24,Ensenada,Conserva de tomate,Almacen,7,1256.91,8798.37
+2026-03-29,Ensenada,Fideos 500g,Alimentos,13,1630.0,21190.0
+2026-08-12,Ensenada,Pan lactal,Panaderia,14,2552.93,35741.02
+2026-07-22,Berisso,Azucar 1kg,Almacen,14,1459.62,20434.68
+2026-03-28,La Plata Centro,Pasta dental,Higiene personal,2,1859.66,3719.32
+2026-04-10,Berisso,Arena sanitaria,Mascotas,15,3895.04,58425.6
+2026-02-22,La Plata Norte,Lavandina 1L,Limpieza,3,1435.19,4305.57
+2026-04-01,Ensenada,Detergente 750ml,Limpieza,13,2350.45,30555.85
+2026-11-18,La Plata Centro,Verduras congeladas,Congelados,6,2405.75,14434.5
+2026-11-20,City Bell,Pizza congelada,Congelados,5,6265.83,31329.15
+2026-09-17,Ensenada,Fideos 500g,Alimentos,2,1362.37,2724.74
+2026-07-08,La Plata Centro,Arroz 1kg,Alimentos,14,1739.02,24346.28
+2026-08-25,La Plata Centro,Alimento gato 1kg,Mascotas,10,4289.81,42898.100000000006
+2026-06-14,La Plata Norte,Papas congeladas 1kg,Congelados,10,3988.49,39884.899999999994
+2026-02-22,Berisso,Leche 1L,Alimentos,13,1839.58,23914.54
+2026-01-21,Ensenada,Gaseosa 2.25L,Bebidas,4,3058.4,12233.6
+2026-11-09,Berisso,Arena sanitaria,Mascotas,3,3462.09,10386.27
+2026-06-23,Berisso,Conserva de tomate,Almacen,11,1377.18,15148.980000000001
+2026-02-18,Berisso,Jugo 1L,Bebidas,9,2058.68,18528.12
+2026-06-20,La Plata Norte,Yogur 190g,Lacteos,2,1002.08,2004.16
+2026-07-20,La Plata Centro,Harina 1kg,Panaderia,3,1270.21,3810.63
+2026-11-26,La Plata Norte,Crema 200ml,Lacteos,13,2054.94,26714.22
+2026-11-27,Berisso,Alimento perro 3kg,Mascotas,11,7250.56,79756.16
+2026-06-08,Berisso,Fideos 500g,Alimentos,3,1631.49,4894.47
+2026-04-26,Berisso,Papas congeladas 1kg,Congelados,3,3613.29,10839.869999999999
+2026-06-22,La Plata Norte,Agua 2L,Bebidas,15,1442.86,21642.899999999998
+2026-03-25,City Bell,Cafe 250g,Almacen,3,5872.9,17618.699999999997
+2026-01-23,La Plata Norte,Limpiador multiuso,Limpieza,7,2473.22,17312.539999999997
+2026-08-18,Berisso,Verduras congeladas,Congelados,4,2704.53,10818.12
+2026-07-08,Ensenada,Papas congeladas 1kg,Congelados,11,4540.14,49941.54
+2026-07-15,La Plata Norte,Verduras congeladas,Congelados,9,2699.42,24294.78
+2026-05-09,Berisso,Jabon tocador,Higiene personal,1,1179.59,1179.59
+2026-09-22,La Plata Centro,Alimento perro 3kg,Mascotas,14,6605.3,92474.2
+2026-08-19,Ensenada,Jabon en polvo 800g,Limpieza,15,3515.62,52734.299999999996
+2026-08-19,La Plata Centro,Gaseosa 2.25L,Bebidas,15,2757.65,41364.75
+2026-04-25,La Plata Centro,Jugo 1L,Bebidas,1,1853.65,1853.65
+2026-03-12,Ensenada,Galletitas dulces,Panaderia,1,1642.31,1642.31
+2026-08-18,La Plata Centro,Limpiador multiuso,Limpieza,10,2203.94,22039.4
+2026-04-21,City Bell,Fideos 500g,Alimentos,14,1294.8,18127.2
+2026-02-26,Berisso,Alimento gato 1kg,Mascotas,13,3962.36,51510.68
+2026-05-03,City Bell,Agua 2L,Bebidas,7,1393.19,9752.33
+2026-02-26,City Bell,Hamburguesas x4,Congelados,14,5527.41,77383.73999999999
+2026-11-20,La Plata Norte,Alimento perro 3kg,Mascotas,9,7578.1,68202.90000000001
+2026-01-01,City Bell,Crema 200ml,Lacteos,10,2070.27,20702.7
+2026-02-13,La Plata Centro,Cafe 250g,Almacen,9,6096.46,54868.14
+2026-09-17,City Bell,Arena sanitaria,Mascotas,13,4117.75,53530.75
+2026-08-29,Berisso,Leche 1L,Alimentos,1,1713.12,1713.12
+2026-07-02,La Plata Norte,Queso cremoso 1kg,Lacteos,13,7652.28,99479.64
+2026-03-10,Berisso,Jugo 1L,Bebidas,1,1872.81,1872.81
+2026-09-03,La Plata Norte,Limpiador multiuso,Limpieza,11,2336.71,25703.81
+2026-01-19,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,5,1975.0,9875.0
+2026-06-08,City Bell,Fideos 500g,Alimentos,9,1399.25,12593.25
+2026-01-19,Berisso,Verduras congeladas,Congelados,13,2792.58,36303.54
+2026-06-19,Berisso,Pan lactal,Panaderia,5,2568.56,12842.8
+2026-08-14,Berisso,Conserva de tomate,Almacen,15,1517.03,22755.45
+2026-09-12,City Bell,Limpiador multiuso,Limpieza,6,2893.23,17359.38
+2026-08-06,La Plata Norte,Queso cremoso 1kg,Lacteos,2,8578.05,17156.1
+2026-06-14,Berisso,Alimento gato 1kg,Mascotas,2,3706.48,7412.96
+2026-11-05,Ensenada,Crema 200ml,Lacteos,12,2116.45,25397.399999999998
+2026-01-22,Berisso,Pan rallado,Panaderia,12,1597.42,19169.04
+2026-11-24,La Plata Centro,Mermelada 454g,Almacen,13,2794.49,36328.369999999995
+2026-09-20,La Plata Norte,Mermelada 454g,Almacen,13,2651.93,34475.09
+2026-11-08,La Plata Centro,Aceite 900ml,Alimentos,11,3566.06,39226.659999999996
+2026-05-01,Berisso,Detergente 750ml,Limpieza,13,2361.81,30703.53
+2026-11-06,Berisso,Azucar 1kg,Almacen,3,1625.58,4876.74
+2026-02-09,Berisso,Pan rallado,Panaderia,10,1289.83,12898.3
+2026-11-29,La Plata Centro,Mermelada 454g,Almacen,5,2291.72,11458.599999999999
+2026-09-13,City Bell,Aceite 900ml,Alimentos,9,3187.51,28687.590000000004
+2026-05-14,City Bell,Jugo 1L,Bebidas,12,1926.38,23116.56
+2026-04-13,La Plata Centro,Crema 200ml,Lacteos,2,1933.51,3867.02
+2026-08-16,Berisso,Papas congeladas 1kg,Congelados,2,4380.3,8760.6
+2026-10-09,Berisso,Pan lactal,Panaderia,9,2707.9,24371.100000000002
+2026-07-05,La Plata Norte,Lavandina 1L,Limpieza,9,1420.91,12788.19
+2026-09-10,City Bell,Lavandina 1L,Limpieza,1,1482.4,1482.4
+2026-10-10,La Plata Centro,Pan rallado,Panaderia,3,1489.02,4467.0599999999995
+2026-07-23,City Bell,Jugo 1L,Bebidas,12,2081.76,24981.120000000003
+2026-10-22,Berisso,Conserva de tomate,Almacen,2,1192.88,2385.76
+2026-08-27,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,11,2173.94,23913.34
+2026-10-28,La Plata Norte,Arena sanitaria,Mascotas,3,3886.17,11658.51
+2026-03-05,La Plata Norte,Azucar 1kg,Almacen,9,1388.86,12499.74
+2026-04-26,City Bell,Jabon en polvo 800g,Limpieza,6,3958.43,23750.579999999998
+2026-05-09,City Bell,Queso cremoso 1kg,Lacteos,4,9099.4,36397.6
+2026-11-17,La Plata Centro,Yogur 190g,Lacteos,5,1011.11,5055.55
+2026-03-28,La Plata Norte,Arena sanitaria,Mascotas,10,4068.69,40686.9
+2026-10-16,La Plata Centro,Jabon en polvo 800g,Limpieza,1,3833.74,3833.74
+2026-11-25,La Plata Norte,Agua 2L,Bebidas,13,1368.94,17796.22
+2026-09-12,Berisso,Azucar 1kg,Almacen,15,1602.22,24033.3
+2026-05-06,Ensenada,Crema 200ml,Lacteos,13,2356.63,30636.190000000002
+2026-02-07,Ensenada,Crema 200ml,Lacteos,12,1885.75,22629.0
+2026-08-26,La Plata Norte,Conserva de tomate,Almacen,4,1276.68,5106.72
+2026-06-26,Berisso,Harina 1kg,Panaderia,7,1103.08,7721.5599999999995
+2026-02-24,La Plata Centro,Arena sanitaria,Mascotas,6,3333.82,20002.920000000002
+2026-05-07,Berisso,Crema 200ml,Lacteos,3,1908.99,5726.97
+2026-05-08,Berisso,Conserva de tomate,Almacen,14,1495.9,20942.600000000002
+2026-03-23,Ensenada,Galletitas dulces,Panaderia,8,2003.94,16031.52
+2026-09-12,Ensenada,Verduras congeladas,Congelados,1,2358.24,2358.24
+2026-05-04,La Plata Centro,Alimento gato 1kg,Mascotas,4,4325.51,17302.04
+2026-09-11,Ensenada,Fideos 500g,Alimentos,10,1602.58,16025.8
+2026-02-25,Berisso,Queso cremoso 1kg,Lacteos,7,7821.53,54750.71
+2026-07-07,City Bell,Pan rallado,Panaderia,1,1400.24,1400.24
+2026-07-05,Ensenada,Alimento perro 3kg,Mascotas,9,6959.38,62634.42
+2026-10-09,City Bell,Alimento gato 1kg,Mascotas,5,4623.13,23115.65
+2026-02-19,Berisso,Gaseosa 2.25L,Bebidas,7,2777.49,19442.43
+2026-03-15,Ensenada,Alimento gato 1kg,Mascotas,4,4349.03,17396.12
+2026-01-24,Berisso,Alimento perro 3kg,Mascotas,1,6632.0,6632.0
+2026-03-18,La Plata Norte,Pizza congelada,Congelados,10,6428.46,64284.6
+2026-03-25,Berisso,Harina 1kg,Panaderia,7,1412.62,9888.34
+2026-02-26,La Plata Centro,Harina 1kg,Panaderia,7,1266.13,8862.91
+2026-10-24,La Plata Centro,Verduras congeladas,Congelados,10,2465.48,24654.8
+2026-09-26,Ensenada,Papas congeladas 1kg,Congelados,11,4275.78,47033.579999999994
+2026-01-17,La Plata Centro,Lavandina 1L,Limpieza,10,1746.69,17466.9
+2026-08-14,Ensenada,Shampoo 400ml,Higiene personal,6,3921.97,23531.82
+2026-09-14,Ensenada,Desodorante,Higiene personal,13,2871.3,37326.9
+2026-09-23,Ensenada,Aceite 900ml,Alimentos,4,3354.45,13417.8
+2026-06-10,City Bell,Alimento gato 1kg,Mascotas,3,4173.39,12520.170000000002
+2026-11-26,City Bell,Harina 1kg,Panaderia,13,1305.59,16972.67
+2026-05-07,La Plata Norte,Papas congeladas 1kg,Congelados,5,4084.96,20424.8
+2026-04-17,Berisso,Manteca 200g,Lacteos,12,2837.89,34054.68
+2026-10-14,Berisso,Verduras congeladas,Congelados,15,3016.9,45253.5
+2026-10-21,Ensenada,Queso cremoso 1kg,Lacteos,11,8865.14,97516.54
+2026-05-29,La Plata Centro,Galletitas dulces,Panaderia,1,1642.69,1642.69
+2026-05-12,La Plata Norte,Pan rallado,Panaderia,12,1433.21,17198.52
+2026-10-15,La Plata Centro,Alimento gato 1kg,Mascotas,12,3942.09,47305.08
+2026-01-26,La Plata Norte,Jabon tocador,Higiene personal,11,1266.71,13933.810000000001
+2026-02-21,Ensenada,Shampoo 400ml,Higiene personal,7,3818.44,26729.08
+2026-01-03,La Plata Norte,Gaseosa 2.25L,Bebidas,9,3285.44,29568.96
+2026-09-02,Berisso,Conserva de tomate,Almacen,11,1221.79,13439.689999999999
+2026-11-27,La Plata Centro,Harina 1kg,Panaderia,1,1382.86,1382.86
+2026-03-31,La Plata Norte,Shampoo 400ml,Higiene personal,7,4464.23,31249.609999999997
+2026-09-11,Berisso,Leche 1L,Alimentos,3,1857.57,5572.71
+2026-06-02,Berisso,Arroz 1kg,Alimentos,10,1909.5,19095.0
+2026-11-25,La Plata Norte,Crema 200ml,Lacteos,9,2178.32,19604.88
+2026-05-20,Berisso,Alimento gato 1kg,Mascotas,4,4602.84,18411.36
+2026-11-28,La Plata Centro,Limpiador multiuso,Limpieza,5,2738.95,13694.75
+2026-10-18,La Plata Norte,Harina 1kg,Panaderia,11,1328.62,14614.82
+2026-09-21,La Plata Centro,Conserva de tomate,Almacen,6,1177.83,7066.98
+2026-09-02,La Plata Centro,Lavandina 1L,Limpieza,6,1741.12,10446.72
+2026-05-01,Berisso,Crema 200ml,Lacteos,8,2322.87,18582.96
+2026-05-14,La Plata Norte,Queso cremoso 1kg,Lacteos,11,8396.86,92365.46
+2026-08-27,City Bell,Arroz 1kg,Alimentos,5,1670.25,8351.25
+2026-11-24,Berisso,Queso cremoso 1kg,Lacteos,15,9878.62,148179.30000000002
+2026-03-10,City Bell,Jabon tocador,Higiene personal,8,1018.55,8148.4
+2026-10-09,City Bell,Pan rallado,Panaderia,15,1429.75,21446.25
+2026-11-02,City Bell,Jabon tocador,Higiene personal,14,1227.83,17189.62
+2026-02-09,La Plata Centro,Verduras congeladas,Congelados,15,2728.05,40920.75
+2026-04-14,La Plata Norte,Arena sanitaria,Mascotas,10,3643.49,36434.899999999994
+2026-03-01,City Bell,Pan rallado,Panaderia,11,1318.27,14500.97
+2026-09-19,Ensenada,Hamburguesas x4,Congelados,8,5388.52,43108.16
+2026-08-22,Ensenada,Limpiador multiuso,Limpieza,10,2243.3,22433.0
+2026-07-22,La Plata Norte,Queso cremoso 1kg,Lacteos,5,9561.96,47809.799999999996
+2026-08-05,City Bell,Agua 2L,Bebidas,6,1417.15,8502.900000000001
+2026-08-30,La Plata Norte,Arroz 1kg,Alimentos,1,1739.03,1739.03
+2026-07-11,Ensenada,Limpiador multiuso,Limpieza,15,2486.86,37302.9
+2026-10-04,Berisso,Azucar 1kg,Almacen,3,1614.09,4842.2699999999995
+2026-10-03,La Plata Norte,Gaseosa 2.25L,Bebidas,7,2908.23,20357.61
+2026-06-02,City Bell,Arroz 1kg,Alimentos,8,1947.69,15581.52
+2026-04-28,La Plata Norte,Conserva de tomate,Almacen,4,1323.64,5294.56
+2026-02-27,Ensenada,Yogur 190g,Lacteos,1,1066.7,1066.7
+2026-04-16,La Plata Centro,Aceite 900ml,Alimentos,2,2912.86,5825.72
+2026-05-06,Ensenada,Hamburguesas x4,Congelados,12,4287.7,51452.399999999994
+2026-01-29,Berisso,Jabon tocador,Higiene personal,3,1134.29,3402.87
+2026-10-23,Berisso,Pasta dental,Higiene personal,10,2001.17,20011.7
+2026-03-15,Ensenada,Pasta dental,Higiene personal,11,1865.48,20520.28
+2026-02-01,La Plata Norte,Manteca 200g,Lacteos,9,3027.85,27250.649999999998
+2026-01-25,Ensenada,Conserva de tomate,Almacen,6,1511.22,9067.32
+2026-08-02,Ensenada,Alimento gato 1kg,Mascotas,7,3791.54,26540.78
+2026-05-04,La Plata Norte,Limpiador multiuso,Limpieza,14,2369.01,33166.14
+2026-10-15,City Bell,Hamburguesas x4,Congelados,7,5617.61,39323.27
+2026-07-18,Berisso,Alimento perro 3kg,Mascotas,4,6886.79,27547.16
+2026-07-09,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,2,2185.45,4370.9
+2026-07-13,La Plata Centro,Fideos 500g,Alimentos,11,1486.09,16346.99
+2026-10-28,La Plata Norte,Gaseosa 2.25L,Bebidas,12,3028.02,36336.24
+2026-06-20,La Plata Centro,Papas congeladas 1kg,Congelados,5,4551.71,22758.55
+2026-03-02,Ensenada,Jabon tocador,Higiene personal,12,1297.86,15574.32
+2026-07-23,Berisso,Jabon tocador,Higiene personal,15,1046.98,15704.7
+2026-08-27,Berisso,Crema 200ml,Lacteos,9,2256.69,20310.21
+2026-09-20,La Plata Centro,Manteca 200g,Lacteos,15,2675.88,40138.200000000004
+2026-04-15,La Plata Centro,Verduras congeladas,Congelados,6,2532.08,15192.48
+2026-01-09,City Bell,Jabon tocador,Higiene personal,5,1150.59,5752.95
+2026-03-20,Ensenada,Mermelada 454g,Almacen,4,2349.5,9398.0
+2026-10-09,Berisso,Desodorante,Higiene personal,11,3140.21,34542.31
+2026-11-25,La Plata Norte,Crema 200ml,Lacteos,12,2157.08,25884.96
+2026-03-13,La Plata Norte,Galletitas dulces,Panaderia,12,1774.74,21296.88
+2026-01-31,La Plata Centro,Arena sanitaria,Mascotas,9,3115.51,28039.590000000004
+2026-07-31,La Plata Norte,Arroz 1kg,Alimentos,3,2038.97,6116.91
+2026-01-05,Berisso,Gaseosa 2.25L,Bebidas,4,2888.82,11555.28
+2026-11-23,Ensenada,Yerba 1kg,Alimentos,11,4872.72,53599.920000000006
+2026-01-04,La Plata Centro,Hamburguesas x4,Congelados,9,5018.37,45165.33
+2026-05-21,La Plata Centro,Yerba 1kg,Bebidas,9,4927.62,44348.58
+2026-08-09,La Plata Norte,Arena sanitaria,Mascotas,13,4066.7,52867.1
+2026-09-26,City Bell,Agua 2L,Bebidas,3,1237.98,3713.94
+2026-07-01,La Plata Centro,Alimento gato 1kg,Mascotas,5,4585.77,22928.850000000002
+2026-08-24,La Plata Norte,Pan rallado,Panaderia,10,1334.15,13341.5
+2026-11-29,Ensenada,Queso cremoso 1kg,Lacteos,13,7560.8,98290.40000000001
+2026-10-10,La Plata Centro,Conserva de tomate,Almacen,8,1165.88,9327.04
+2026-09-13,Berisso,Detergente 750ml,Limpieza,14,2222.38,31113.32
+2026-04-28,City Bell,Agua 2L,Bebidas,4,1495.5,5982.0
+2026-01-24,Berisso,Verduras congeladas,Congelados,15,2345.99,35189.85
+2026-01-17,Berisso,Arena sanitaria,Mascotas,3,4055.2,12165.599999999999
+2026-10-28,Ensenada,Aceite 900ml,Alimentos,3,3538.16,10614.48
+2026-03-25,Ensenada,Jugo 1L,Bebidas,10,1809.07,18090.7
+2026-07-16,La Plata Centro,Alimento gato 1kg,Mascotas,13,4517.89,58732.57000000001
+2026-06-27,La Plata Norte,Arena sanitaria,Mascotas,1,3182.57,3182.57
+2026-11-06,City Bell,Jugo 1L,Bebidas,13,2021.9,26284.7
+2026-01-16,Ensenada,Mermelada 454g,Almacen,11,2308.8,25396.800000000003
+2026-07-02,Ensenada,Papas congeladas 1kg,Congelados,9,4533.14,40798.26
+2026-02-13,La Plata Norte,Limpiador multiuso,Limpieza,13,2663.96,34631.48
+2026-05-18,La Plata Norte,Agua 2L,Bebidas,3,1292.2,3876.6000000000004
+2026-07-04,Berisso,Mermelada 454g,Almacen,2,2177.89,4355.78
+2026-05-19,La Plata Norte,Verduras congeladas,Congelados,2,2391.36,4782.72
+2026-10-13,La Plata Centro,Conserva de tomate,Almacen,9,1343.85,12094.65
+2026-07-01,City Bell,Arroz 1kg,Alimentos,9,1634.25,14708.25
+2026-01-07,La Plata Centro,Pan rallado,Panaderia,5,1405.8,7029.0
+2026-10-20,Ensenada,Alimento perro 3kg,Mascotas,9,6702.3,60320.700000000004
+2026-05-18,La Plata Norte,Lavandina 1L,Limpieza,5,1440.78,7203.9
+2026-08-11,Ensenada,Gaseosa 2.25L,Bebidas,5,2817.73,14088.65
+2026-05-09,Ensenada,Jugo 1L,Bebidas,4,2082.91,8331.64
+2026-02-24,Ensenada,Desodorante,Higiene personal,3,2622.77,7868.3099999999995
+2026-06-18,City Bell,Pan rallado,Panaderia,8,1372.59,10980.72
+2026-06-14,La Plata Norte,Jabon en polvo 800g,Limpieza,10,3958.22,39582.2
+2026-04-01,Berisso,Verduras congeladas,Congelados,7,3043.61,21305.27
+2026-06-16,Ensenada,Papas congeladas 1kg,Congelados,7,3759.95,26319.649999999998
+2026-10-16,City Bell,Pan lactal,Panaderia,4,2961.47,11845.88
+2026-08-25,Berisso,Detergente 750ml,Limpieza,12,2074.37,24892.44
+2026-09-13,La Plata Norte,Cerveza sin alcohol  lata,Bebidas,3,2247.0,6741.0
+2026-08-05,Ensenada,Yogur 190g,Lacteos,13,943.44,12264.720000000001
+2026-10-01,Ensenada,Pizza congelada,Congelados,9,6479.47,58315.23
+2026-07-04,City Bell,Alimento perro 3kg,Mascotas,12,8270.28,99243.36000000002
+2026-05-08,La Plata Norte,Agua 2L,Bebidas,11,1403.23,15435.53
+2026-11-27,Berisso,Yerba 1kg,Alimentos,11,4510.9,49619.899999999994
+2026-01-06,City Bell,Azucar 1kg,Almacen,2,1436.43,2872.86
+2026-10-25,Ensenada,Arena sanitaria,Mascotas,12,3684.0,44208.0
+2026-08-26,City Bell,Pan rallado,Panaderia,13,1517.41,19726.33
+2026-01-13,Ensenada,Jabon en polvo 800g,Limpieza,8,3098.64,24789.12
+2026-03-14,Ensenada,Agua 2L,Bebidas,6,1265.64,7593.84
+2026-06-28,Ensenada,Desodorante,Higiene personal,8,2455.07,19640.56
+2026-06-03,La Plata Centro,Pan lactal,Panaderia,1,3144.56,3144.56
+2026-11-28,La Plata Norte,Fideos 500g,Alimentos,2,1516.4,3032.8
+2026-10-10,Ensenada,Jabon tocador,Higiene personal,3,1077.23,3231.69
+2026-07-27,Ensenada,Papas congeladas 1kg,Congelados,11,3647.81,40125.909999999996
+2026-11-11,City Bell,Azucar 1kg,Almacen,15,1408.8,21132.0
+2026-01-03,Berisso,Conserva de tomate,Almacen,12,1227.77,14733.24
+2026-10-02,La Plata Norte,Agua 2L,Bebidas,3,1286.66,3859.9800000000005
+2026-05-15,City Bell,Hamburguesas x4,Congelados,11,5466.2,60128.2
+2026-11-09,Berisso,Pan rallado,Panaderia,7,1478.54,10349.779999999999
+2026-11-13,Berisso,Pan rallado,Panaderia,3,1573.77,4721.3099999999995
+2026-06-10,La Plata Centro,Gaseosa 2.25L,Bebidas,2,2664.4,5328.8
+2026-03-14,City Bell,Jabon en polvo 800g,Limpieza,9,3388.23,30494.07
+2026-08-05,City Bell,Limpiador multiuso,Limpieza,3,2565.0,7695.0
+2026-09-08,Berisso,Lavandina 1L,Limpieza,5,1383.13,6915.650000000001
+2026-07-03,La Plata Norte,Hamburguesas x4,Congelados,1,4921.84,4921.84
+2026-07-29,Ensenada,Conserva de tomate,Almacen,11,1335.77,14693.47
+2026-02-12,La Plata Norte,Papas congeladas 1kg,Congelados,10,3468.11,34681.1
+2026-05-21,La Plata Norte,Queso cremoso 1kg,Lacteos,4,8850.9,35403.6
+2026-10-09,La Plata Centro,Pizza congelada,Congelados,9,5118.19,46063.71
+2026-10-05,Ensenada,Manteca 200g,Lacteos,14,2878.29,40296.06
+2026-08-06,La Plata Norte,Alimento perro 3kg,Mascotas,2,7925.74,15851.48
