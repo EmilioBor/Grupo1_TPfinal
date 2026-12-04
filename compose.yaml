@@ -1,0 +1,8 @@
+
+services:
+  procesador:
+    build: .
+    container_name: tp_ventas
+    volumes:
+      - ./datos:/app/datos
+      - ./resultados:/app/resultados
