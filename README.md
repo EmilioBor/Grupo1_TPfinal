@@ -10,7 +10,7 @@
 
 El presente trabajo práctico tiene como objetivo aplicar los conceptos de infraestructura para ciencia de datos mediante el procesamiento y análisis de un conjunto de datos de ventas de diferentes sucursales comerciales.
 
-Se trabaja con un archivo CSV que contiene información sobre fechas de venta, sucursales, productos, categorías, cantidades y precios unitarios.
+Se trabaja con un archivo CSV creado con inteligencia artificial, posee 500 registros con 6 columnas las cuales son fecha de venta, sucursales, productos, categorías, cantidades y precios unitarios.
 
 A través de herramientas de Python, Pandas y Docker, se desarrolla un flujo de procesamiento que permite cargar, explorar, limpiar, transformar y analizar los datos, además de generar archivos de salida en formatos CSV y Parquet.
 
@@ -29,16 +29,16 @@ El proyecto también contempla la ejecución del procesamiento dentro de un cont
 
 ## 3. Tecnologías utilizadas
 
-| Tecnología         | Utilización |
-|---                 |---|
+| Tecnología         | Utilización                                               |
+| ------------------ | --------------------------------------------------------- |
 | Python             | Lenguaje de programación utilizado para el procesamiento. |
-| Pandas             | Manipulación, limpieza y análisis de datos. |
-| Matplotlib         | Visualización gráfica de los resultados. |
-| PyArrow            | Lectura y escritura del formato Parquet. |
-| Jupyter Notebook   | Desarrollo del análisis exploratorio. |
-| Visual Studio Code | Entorno de desarrollo. |
-| Docker             | Contenerización del procesamiento. |
-| Docker Compose     | Configuración y ejecución del contenedor. |
+| Pandas             | Manipulación, limpieza y análisis de datos.               |
+| Matplotlib         | Visualización gráfica de los resultados.                  |
+| PyArrow            | Lectura y escritura del formato Parquet.                  |
+| Jupyter Notebook   | Desarrollo del análisis exploratorio.                     |
+| Visual Studio Code | Entorno de desarrollo.                                    |
+| Docker             | Contenerización del procesamiento.                        |
+| Docker Compose     | Configuración y ejecución del contenedor.                 |
 
 ## 4. Estructura del proyecto
 
@@ -129,14 +129,14 @@ Se utiliza un conjunto de datos sintético de ventas con las siguientes caracter
 
 El conjunto de datos contiene los siguientes campos:
 
-| Campo             | Descripción |
-|       ---         |---|
+| Campo             | Descripción                                   |
+| ----------------- | --------------------------------------------- |
 | `fecha`           | Fecha de la operación, en formato YYYY-MM-DD. |
-| `sucursal`        | Sucursal donde se realizó la venta. |
-| `producto`        | Nombre del producto vendido. |
-| `categoria`       | Categoría a la que pertenece el producto. |
-| `cantidad`        | Unidades vendidas. |
-| `precio_unitario` | Precio individual del producto. |
+| `sucursal`        | Sucursal donde se realizó la venta.           |
+| `producto`        | Nombre del producto vendido.                  |
+| `categoria`       | Categoría a la que pertenece el producto.     |
+| `cantidad`        | Unidades vendidas.                            |
+| `precio_unitario` | Precio individual del producto.               |
 
 ### 6.2. Exploración inicial
 
@@ -166,11 +166,11 @@ Una inconsistencia en el nombre de una categoría fue corregida mediante una nor
 
 **Resultado de la limpieza:**
 
-| Concepto               | Cantidad |
-|         ---            |---:|
-| Registros originales   | 500 |
-| Registros conservados  | 493 |
-| Registros eliminados   | 7 |
+| Concepto              | Cantidad |
+| --------------------- | -------: |
+| Registros originales  |      500 |
+| Registros conservados |      493 |
+| Registros eliminados  |        7 |
 
 Luego del proceso, los datos quedaron sin valores nulos en los campos requeridos y con cantidades y precios válidos.
 
@@ -320,7 +320,3 @@ Finalmente, la incorporación de Docker permitió encapsular el entorno de ejecu
 Las pruebas de persistencia y de fallo controlado permitieron verificar el funcionamiento de los volúmenes y el comportamiento del sistema ante situaciones de error.
 
 En conclusión, el trabajo permitió integrar conceptos de infraestructura, programación y análisis de datos en una solución funcional, reproducible y preparada para futuras ampliaciones.
-
----
-
-**Fin del documento.**
