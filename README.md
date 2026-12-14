@@ -2,6 +2,8 @@
 
 ## Grupo 1: Ventas por sucursal
 
+## Integrantes: Bordignon Emilio Javier - Miranda Victoria
+
 **Universidad Tecnológica Nacional – Facultad Regional La Plata**
 
 ---
@@ -77,36 +79,95 @@ Grupo1_TPfinal/
 - `compose.yaml`: configura el servicio, su construcción y los volúmenes.
 - `requirements.txt`: especifica las dependencias necesarias.
 
-## 5. Unidad 1 – Infraestructura para Ciencia de Datos
 
 ### 5.1. Flujo de procesamiento
 
-El flujo de trabajo implementado es:
+El proceso implementado sigue un flujo secuencial que comienza con la lectura del archivo CSV original y finaliza con la generación de los resultados procesados.
 
-1. Lectura del archivo CSV.
-2. Exploración inicial de los datos.
-3. Identificación de valores faltantes e inconsistencias.
-4. Limpieza y transformación.
-5. Cálculo de indicadores de ventas.
-6. Generación de tablas y gráficos.
-7. Exportación de resultados en diferentes formatos.
+```mermaid
+flowchart TD
+    A["Archivo ventas.csv"] --> B["Carga de datos con Pandas"]
+    B --> C["Exploración y diagnóstico"]
+    C --> D["Limpieza y transformación"]
+    D --> E["Cálculo de facturación"]
+    E --> F["Agrupación por sucursal"]
+    F --> G["Generación de resultados"]
+    G --> H["resumen_sucursales.csv"]
+    G --> I["datos_procesados.csv"]
+    G --> J["datos_procesados.parquet"]
+```
 
-### 5.2. Recursos de infraestructura
+El flujo se desarrolla en dos etapas complementarias:
 
-Los principales recursos de hardware involucrados son:
+- **Análisis exploratorio:** se utiliza Jupyter Notebook para inspeccionar los datos, detectar inconsistencias, realizar la limpieza y obtener visualizaciones.
+- **Procesamiento automatizado:** el script `src/procesar.py` realiza las operaciones principales de limpieza y generación de resultados, permitiendo su ejecución local o mediante Docker.
 
-- **CPU:** ejecuta las instrucciones del programa y realiza las operaciones de cálculo y transformación.
-- **Memoria RAM:** almacena temporalmente los datos que Pandas utiliza durante el procesamiento.
-- **Almacenamiento:** conserva el archivo CSV original, los resultados y los archivos del proyecto.
-- **Red:** permite descargar imágenes de contenedores y dependencias, además de facilitar la comunicación con servicios externos cuando corresponda.
+### 5.2. Configuración de hardware propuesta
 
-### 5.3. Escalabilidad
+Para ejecutar el proyecto se propone una computadora con las siguientes características:
 
-El procesamiento de 500 registros puede realizarse sin inconvenientes en una computadora personal.
+| Componente | Configuración propuesta | Justificación |
+|---              |---        |---|
+| CPU             | 4 núcleos (AMD Ryzen 5 3400G (AM4)) | Permite ejecutar Python, Pandas y Docker junto con otras aplicaciones del entorno de desarrollo. |
+| Memoria RAM     | 8 GB como mínimo recomendado (DDR4 8GB 3200MHZ VCCIT)| Proporciona memoria suficiente para el procesamiento del dataset actual y la ejecución simultánea de VS Code y Docker Desktop. |
+| Almacenamiento  | SSD con al menos 500 GB libres (Kingston) | Permite almacenar el proyecto, las dependencias, las imágenes Docker y los archivos generados. |
 
-Sin embargo, al incrementar el volumen a millones de registros, pueden aparecer limitaciones relacionadas con la memoria RAM, el tiempo de procesamiento y las operaciones de lectura y escritura sobre el almacenamiento.
+Esta configuración es adecuada para el volumen de datos utilizado en el trabajo, compuesto por 500 registros y 6 columnas.
 
-En ese escenario sería necesario evaluar técnicas de procesamiento por bloques, optimización de consultas, formatos columnares como Parquet y herramientas de procesamiento distribuido.
+Para escenarios de desarrollo más exigentes, especialmente cuando se ejecutan simultáneamente notebooks, contenedores y otras aplicaciones, sería conveniente disponer de 16 GB de RAM.
+
+La configuración propuesta busca mantener un equilibrio entre rendimiento, disponibilidad de recursos y costo, sin incorporar hardware innecesario para el alcance actual.
+
+### 5.3. Posibles cuellos de botella y escalabilidad
+
+El procesamiento actual de 500 registros presenta una necesidad de recursos bajos y puede ejecutarse sin inconvenientes en una computadora personal.
+
+Sin embargo, si el volumen de datos aumenta considerablemente, por ejemplo, al pasar de 500 registros a varios millones, pueden aparecer distintos cuellos de botella:
+
+**1. Memoria RAM**
+
+Pandas trabaja principalmente cargando los datos en memoria. A medida que aumenta la cantidad de registros y columnas, también aumenta el consumo de RAM.
+
+Además, durante las operaciones de limpieza, transformación y agrupamiento pueden generarse copias temporales de los DataFrames, incrementando el consumo de memoria.
+
+Si los datos superan la memoria disponible, el procesamiento puede volverse muy lento o incluso finalizar por falta de recursos.
+
+**Posibles soluciones:**
+- Procesar los archivos por bloques utilizando `chunksize`.
+- Optimizar los tipos de datos de las columnas.
+- Evitar copias innecesarias de los DataFrames.
+- Incrementar la memoria RAM disponible.
+
+**2. Procesamiento de CPU**
+
+Operaciones como conversiones de tipos, agrupamientos (`groupby`), ordenamientos y cálculos sobre grandes cantidades de registros requieren mayor capacidad de procesamiento.
+
+Con volúmenes elevados, estas operaciones pueden incrementar considerablemente el tiempo de ejecución.
+
+**Posibles soluciones:**
+- Optimizar las operaciones de Pandas.
+- Reducir transformaciones innecesarias.
+- Evaluar herramientas que permitan procesamiento paralelo o distribuido.
+
+**3. Almacenamiento y operaciones de entrada/salida**
+
+La lectura de archivos CSV de gran tamaño puede ser más lenta debido a que se trata de un formato de texto que requiere interpretar y convertir los valores.
+
+Asimismo, la generación de múltiples archivos de salida puede aumentar las operaciones de escritura sobre el disco.
+
+**Posibles soluciones:**
+- Utilizar discos SSD.
+- Almacenar los datos en formato Parquet.
+- Procesar solamente las columnas necesarias.
+- Evitar lecturas y escrituras repetitivas.
+
+**4. Limitaciones de una arquitectura local**
+
+Docker permite encapsular el entorno de ejecución, pero no elimina las limitaciones físicas de la computadora donde se ejecuta.
+
+Si el volumen de datos supera la capacidad de una sola máquina, podría ser necesario utilizar herramientas de procesamiento distribuido, como Apache Spark o Dask.
+
+En conclusión, para el escenario actual una infraestructura local resulta suficiente. Sin embargo, a medida que aumenta el volumen de información, resulta necesario optimizar el uso de memoria, CPU y almacenamiento, o evaluar una arquitectura distribuida.
 
 ### 5.4. Infraestructura local y nube
 
@@ -115,6 +176,7 @@ La infraestructura local permite desarrollar y probar el procesamiento utilizand
 Una infraestructura en la nube permitiría disponer de recursos escalables de procesamiento y almacenamiento, facilitando el trabajo con volúmenes de datos mayores y el acceso desde diferentes entornos.
 
 Para el alcance de este trabajo se utiliza infraestructura local, complementada con Docker para garantizar la reproducibilidad del entorno.
+
 
 ## 6. Unidad 2 – Procesamiento y análisis de datos
 
@@ -287,13 +349,21 @@ docker compose run --build --rm procesador
 
 ### 7.6. Prueba de persistencia
 
-Para verificar la persistencia de los datos se eliminó temporalmente uno de los archivos generados en la carpeta `resultados/`.
+Se realizó una prueba para comprobar que los archivos generados por el procesamiento permanecen disponibles en el sistema host incluso después de eliminar el contenedor Docker.
 
-Luego se volvió a ejecutar el contenedor.
+Para ello se siguió el siguiente procedimiento:
 
-El archivo eliminado fue generado nuevamente y quedó disponible en la carpeta local.
+1. Se ejecutó el procesamiento mediante `docker compose up --build`.
+2. Se verificó que el contenedor finalizara correctamente.
+3. Se ejecutó `docker compose down` para eliminar el contenedor.
+4. Se comprobó que el servicio ya no apareciera mediante `docker compose ps -a`.
+5. Se verificó el contenido de la carpeta local `resultados/`.
 
-Esta prueba permitió comprobar que los archivos generados dentro del contenedor se conservan mediante el bind mount configurado.
+Los archivos `resumen_sucursales.csv`, `datos_procesados.csv` y `datos_procesados.parquet` continuaron disponibles en el sistema host luego de eliminar el contenedor.
+
+Esta prueba demuestra que los datos generados no dependen del ciclo de vida del contenedor, ya que se almacenan en una carpeta del sistema host conectada mediante un bind mount.
+
+Por lo tanto, la eliminación del contenedor no implica la pérdida de los resultados del procesamiento.
 
 ### 7.7. Prueba de fallo controlado
 
@@ -306,6 +376,22 @@ El programa generó un error `FileNotFoundError`, ya que no pudo encontrar el ar
 Posteriormente se restauró el nombre original del archivo y se volvió a ejecutar el contenedor.
 
 El procesamiento finalizó correctamente, demostrando la identificación y corrección del problema.
+
+### 7.8. Evidencias de las pruebas realizadas
+
+A continuación se presentan las evidencias de las pruebas ejecutadas durante la implementación de Docker.
+
+**Ejecución correcta del procesamiento:**
+
+![Ejecución Docker](evidencias/docker_ejecucion.png)
+
+**Comprobación de persistencia después de eliminar el contenedor:**
+
+![Persistencia Docker](evidencias/docker_persistencia.png)
+
+**Prueba de fallo controlado:**
+
+![Error controlado Docker](evidencias/docker_error_controlado.png)
 
 ## 8. Conclusiones
 
