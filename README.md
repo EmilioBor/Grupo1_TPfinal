@@ -84,6 +84,7 @@ Grupo1_TPfinal/
 
 El proceso implementado sigue un flujo secuencial que comienza con la lectura del archivo CSV original y finaliza con la generación de los resultados procesados.
 
+```mermaid
 
 flowchart TD
     A(["Inicio del procesamiento"]) --> B["Lectura de datos<br/>ventas.csv"]
@@ -122,9 +123,7 @@ flowchart TD
     style D fill:#fff2cc,stroke:#bf9000,color:#000
     style M fill:#cfe2f3,stroke:#3d85c6,color:#000
 
-
-El flujo se desarrolla en dos etapas complementarias:
-
+```
 
 El flujo de procesamiento comienza con la lectura del archivo `ventas.csv`, seguido de una etapa de exploración inicial para conocer las dimensiones, los tipos de datos y las principales características del conjunto de datos.
 
