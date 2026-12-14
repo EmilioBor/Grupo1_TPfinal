@@ -288,6 +288,7 @@ El archivo `requirements.txt` contiene:
 ```text
 pandas
 pyarrow
+matplotlib
 ```
 
 Estas bibliotecas permiten realizar las operaciones de procesamiento y exportación de datos.
