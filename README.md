@@ -84,23 +84,56 @@ Grupo1_TPfinal/
 
 El proceso implementado sigue un flujo secuencial que comienza con la lectura del archivo CSV original y finaliza con la generación de los resultados procesados.
 
-```mermaid
+
 flowchart TD
-    A["Archivo ventas.csv"] --> B["Carga de datos con Pandas"]
-    B --> C["Exploración y diagnóstico"]
-    C --> D["Limpieza y transformación"]
-    D --> E["Cálculo de facturación"]
-    E --> F["Agrupación por sucursal"]
-    F --> G["Generación de resultados"]
-    G --> H["resumen_sucursales.csv"]
-    G --> I["datos_procesados.csv"]
-    G --> J["datos_procesados.parquet"]
-```
+    A(["Inicio del procesamiento"]) --> B["Lectura de datos<br/>ventas.csv"]
+    B --> C["Exploración inicial<br/>dimensiones, tipos y estadísticas"]
+    C --> D["Limpieza y validación"]
+    
+    D --> E["Normalización de categorías"]
+    E --> F["Conversión de tipos de datos"]
+    F --> G["Tratamiento de valores nulos<br/>y registros inconsistentes"]
+    G --> H["Filtrado de registros inválidos"]
+    
+    H --> I["Cálculo de facturación<br/>cantidad × precio_unitario"]
+    
+    I --> J["Análisis y agrupación"]
+    
+    J --> K["Facturación total<br/>por sucursal"]
+    J --> L["Unidades vendidas<br/>por categoría"]
+    
+    K --> M["Generación de resultados"]
+    L --> M
+    
+    M --> N["Resumen de sucursales<br/>resumen_sucursales.csv"]
+    M --> O["Datos procesados<br/>datos_procesados.csv"]
+    M --> P["Datos procesados<br/>datos_procesados.parquet"]
+    M --> Q["Gráfico de barras horizontales<br/>facturación por sucursal"]
+    M --> R["Gráfico de barras horizontales<br/>unidades por categoría"]
+    
+    N --> S(["Fin del procesamiento"])
+    O --> S
+    P --> S
+    Q --> S
+    R --> S
+    
+    style A fill:#d9ead3,stroke:#38761d,color:#000
+    style S fill:#d9ead3,stroke:#38761d,color:#000
+    style D fill:#fff2cc,stroke:#bf9000,color:#000
+    style M fill:#cfe2f3,stroke:#3d85c6,color:#000
+
 
 El flujo se desarrolla en dos etapas complementarias:
 
-- **Análisis exploratorio:** se utiliza Jupyter Notebook para inspeccionar los datos, detectar inconsistencias, realizar la limpieza y obtener visualizaciones.
-- **Procesamiento automatizado:** el script `src/procesar.py` realiza las operaciones principales de limpieza y generación de resultados, permitiendo su ejecución local o mediante Docker.
+
+El flujo de procesamiento comienza con la lectura del archivo `ventas.csv`, seguido de una etapa de exploración inicial para conocer las dimensiones, los tipos de datos y las principales características del conjunto de datos.
+
+Posteriormente, se realiza la limpieza y validación de la información, que incluye la normalización de categorías, la conversión de tipos de datos, el tratamiento de valores faltantes y la eliminación de registros inconsistentes.
+
+Una vez obtenidos los datos limpios, se calcula la facturación de cada operación multiplicando la cantidad vendida por el precio unitario. Luego, se realizan agrupaciones para obtener la facturación total por sucursal y las unidades vendidas por categoría.
+
+Finalmente, el proceso genera los archivos de resultados en formatos CSV y Parquet, junto con dos gráficos de barras horizontales que permiten visualizar y comparar los resultados obtenidos.
+
 
 ### 5.2. Configuración de hardware propuesta
 
